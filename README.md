@@ -285,4 +285,4 @@ To-do:
 
 ---
 
-Authoring: **AI-assisted · human review pending before publication** (Signature methods section and EIP-712 voting field updates added on December 11, 2026; labelling notice prepared December 15, 2026) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
+Authoring: **AI-assisted · human-reviewed** (Signature methods section and EIP-712 voting field updates added on December 11, 2026; labelling notice added December 15, 2026) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
