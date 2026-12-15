@@ -282,3 +282,7 @@ To-do:
 **QA & planning references:** [QA list](https://docs.google.com/document/d/1Ljhx3PZBQmevXxMxnKzH8qUhySBRHOX8gZNX680LsYk/edit?usp=sharing) · [Milestone list](https://whimsical.com/mossland-dao-WeR1H6NQaWxLMroqPm4ygU)
 
 </details>
+
+---
+
+Authoring: **AI-assisted · human review pending before publication** (Signature methods section and EIP-712 voting field updates added on December 11, 2026; labelling notice prepared December 15, 2026) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
